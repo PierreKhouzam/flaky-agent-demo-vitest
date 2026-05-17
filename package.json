@@ -1,0 +1,13 @@
+{
+  "name": "flaky-agent-demo-vitest",
+  "version": "1.0.0",
+  "description": "FLAKY-AGENT demo: Vitest debounce and animation timing flakiness",
+  "type": "module",
+  "scripts": {
+    "test": "mkdir -p reports && node scripts/run-and-report.js"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.8",
+    "typescript": "^5.5.4"
+  }
+}
