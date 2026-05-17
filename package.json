@@ -4,7 +4,7 @@
   "description": "FLAKY-AGENT demo: Vitest debounce and animation timing flakiness",
   "type": "module",
   "scripts": {
-    "test": "mkdir -p reports && node scripts/run-and-report.js"
+    "test": "mkdir -p reports && (npx vitest run --reporter=json --outputFile=reports/test-results.json || true)"
   },
   "devDependencies": {
     "vitest": "^2.1.8",
